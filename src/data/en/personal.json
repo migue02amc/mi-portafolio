@@ -3,7 +3,7 @@
   "url": "https://www.example.com",
   "addressLocality": "Xalapa",
   "addressRegion": "Veracruz",
-  "title": "Software Engineer",
+  "title": "Software Developer",
   "photo": "/images/personal/me.jpg",
   "photoAlt": "Profile photo of Miguel Ángel Morales Cruz",
   "email": "moralesmiguelangel176@gmail.com",
@@ -28,15 +28,15 @@
   "signal": "",
   "blog": "",
   "cv": "",
-  "education": "B.S. in Software Engineering · Universidad Veracruzana (2026)",
+  "education": "",
   "portfolioUrl": "",
   "heroRole": "Mobile/Backend Developer with a strong focus on Software Quality (QA)",
   "heroSocialLinks": [
     "github",
     "linkedin"
   ],
-  "bio": "Software Engineer with hands-on experience in mobile ecosystems (Android, Kotlin, Jetpack Compose) and backend (Node.js, C#, PHP). I focus on building readable and maintainable applications by applying clean architectural patterns such as Clean Architecture, actively participating in the design of RESTful APIs and the integration of relational databases (MySQL, SQL Server). Through my experience in institutional environments, I integrate Quality Assurance (QA) into the development cycle, executing test plans and automation (JUnit, MockK) to validate deliverables. My goal is to contribute reliable code and continue consolidating my technical skills.",
-  "aboutLong": "Software Engineer with hands-on experience in mobile ecosystems (Android, Kotlin, Jetpack Compose) and backend (Node.js, C#, PHP). I focus on building readable and maintainable applications by applying clean architectural patterns such as Clean Architecture, actively participating in the design of RESTful APIs and the integration of relational databases (MySQL, SQL Server). Through my experience in institutional environments, I integrate Quality Assurance (QA) into the development cycle, executing test plans and automation (JUnit, MockK) to validate deliverables. My goal is to contribute reliable code and continue consolidating my technical skills.",
+  "bio": "Software Developer focused on mobile ecosystems (Android, Kotlin, Jetpack Compose) and backend (Node.js, C#, PHP). I focus on building readable and maintainable applications by applying clean architectural patterns such as Clean Architecture, participating in the design of RESTful APIs and the integration of relational databases (MySQL, SQL Server). I integrate Quality Assurance (QA) into the development cycle through test plans and automation (JUnit, MockK) to validate deliverables. My goal is to contribute reliable code and continue consolidating my technical skills.",
+  "aboutLong": "Software Developer focused on mobile ecosystems (Android, Kotlin, Jetpack Compose) and backend (Node.js, C#, PHP). I focus on building readable and maintainable applications by applying clean architectural patterns such as Clean Architecture, participating in the design of RESTful APIs and the integration of relational databases (MySQL, SQL Server). I integrate Quality Assurance (QA) into the development cycle through test plans and automation (JUnit, MockK) to validate deliverables. My goal is to contribute reliable code and continue consolidating my technical skills.",
   "languages": [
     {
       "name": "Spanish",

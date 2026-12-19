@@ -3,7 +3,7 @@
   "url": "https://www.example.com",
   "addressLocality": "Xalapa",
   "addressRegion": "Veracruz",
-  "title": "Ingeniero de Software",
+  "title": "Desarrollador de Software",
   "photo": "/images/personal/me.jpg",
   "photoAlt": "Foto de perfil de Miguel Ángel Morales Cruz",
   "email": "moralesmiguelangel176@gmail.com",
@@ -29,15 +29,15 @@
   "blog": "",
   "resume": "/Miguel_Angel_Morales_Cruz_CV.pdf",
   "cv": "",
-  "education": "Licenciatura en Ingeniería de Software · Universidad Veracruzana (2026)",
+  "education": "",
   "portfolioUrl": "",
   "heroRole": "Desarrollador (Móvil/Backend) con enfoque en la Calidad del Software (QA)",
   "heroSocialLinks": [
     "github",
     "linkedin"
   ],
-  "bio": "Ingeniero de Software con experiencia práctica en ecosistemas móviles (Android, Kotlin, Jetpack Compose) y backend (Node.js, C#, PHP). Me dedico a construir aplicaciones legibles y mantenibles aplicando arquitecturas limpias como Clean Architecture, participando activamente en el diseño de APIs RESTful y la integración de bases de datos relacionales (MySQL, SQL Server). A través de mi experiencia en entornos institucionales, integro el Aseguramiento de Calidad (QA) en el ciclo de desarrollo, ejecutando planes de prueba y automatización (JUnit, MockK) para validar entregas. Mi objetivo es aportar código confiable y seguir consolidando mis habilidades técnicas.",
-  "aboutLong": "Ingeniero de Software con experiencia práctica en ecosistemas móviles (Android, Kotlin, Jetpack Compose) y backend (Node.js, C#, PHP). Me dedico a construir aplicaciones legibles y mantenibles aplicando arquitecturas limpias como Clean Architecture, participando activamente en el diseño de APIs RESTful y la integración de bases de datos relacionales (MySQL, SQL Server). A través de mi experiencia en entornos institucionales, integro el Aseguramiento de Calidad (QA) en el ciclo de desarrollo, ejecutando planes de prueba y automatización (JUnit, MockK) para validar entregas. Mi objetivo es aportar código confiable y seguir consolidando mis habilidades técnicas.",
+  "bio": "Desarrollador de Software enfocado en ecosistemas móviles (Android, Kotlin, Jetpack Compose) y backend (Node.js, C#, PHP). Me dedico a construir aplicaciones legibles y mantenibles aplicando arquitecturas limpias como Clean Architecture, participando en el diseño de APIs RESTful y la integración de bases de datos relacionales (MySQL, SQL Server). Integro el Aseguramiento de Calidad (QA) en el ciclo de desarrollo mediante planes de prueba y automatización (JUnit, MockK) para validar cada entrega. Mi objetivo es aportar código confiable y seguir consolidando mis habilidades técnicas.",
+  "aboutLong": "Desarrollador de Software enfocado en ecosistemas móviles (Android, Kotlin, Jetpack Compose) y backend (Node.js, C#, PHP). Me dedico a construir aplicaciones legibles y mantenibles aplicando arquitecturas limpias como Clean Architecture, participando en el diseño de APIs RESTful y la integración de bases de datos relacionales (MySQL, SQL Server). Integro el Aseguramiento de Calidad (QA) en el ciclo de desarrollo mediante planes de prueba y automatización (JUnit, MockK) para validar cada entrega. Mi objetivo es aportar código confiable y seguir consolidando mis habilidades técnicas.",
   "languages": [
     {
       "name": "Español",
