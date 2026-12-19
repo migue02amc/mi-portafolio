@@ -10,7 +10,7 @@
   "phone": "+52 231 157 3187",
   "phoneTel": "tel:+522311573187",
   "location": "Xalapa, Veracruz",
-  "linkedin": "miguel-angel-morales-381b8a385",
+  "linkedin": "",
   "github": "migue02amc",
   "gitlab": "",
   "facebook": "",
@@ -32,8 +32,7 @@
   "portfolioUrl": "",
   "heroRole": "Mobile/Backend Developer with a strong focus on Software Quality (QA)",
   "heroSocialLinks": [
-    "github",
-    "linkedin"
+    "github"
   ],
   "bio": "Software Developer focused on mobile ecosystems (Android, Kotlin, Jetpack Compose) and backend (Node.js, C#, PHP). I focus on building readable and maintainable applications by applying clean architectural patterns such as Clean Architecture, participating in the design of RESTful APIs and the integration of relational databases (MySQL, SQL Server). I integrate Quality Assurance (QA) into the development cycle through test plans and automation (JUnit, MockK) to validate deliverables. My goal is to contribute reliable code and continue consolidating my technical skills.",
   "aboutLong": "Software Developer focused on mobile ecosystems (Android, Kotlin, Jetpack Compose) and backend (Node.js, C#, PHP). I focus on building readable and maintainable applications by applying clean architectural patterns such as Clean Architecture, participating in the design of RESTful APIs and the integration of relational databases (MySQL, SQL Server). I integrate Quality Assurance (QA) into the development cycle through test plans and automation (JUnit, MockK) to validate deliverables. My goal is to contribute reliable code and continue consolidating my technical skills.",
