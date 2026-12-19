@@ -8,9 +8,9 @@
   "web3formsKey": "213756cc-dafc-4289-bbfb-5b3fa5ac6216",
   "footerAttribution": {
     "builder": "Built with Astro Portfolio Theme",
-    "builderUrl": "https://github.com/MiguelMorales2002",
+    "builderUrl": "https://github.com/migue02amc",
     "host": "Technical profile and personal projects",
-    "hostUrl": "https://github.com/MiguelMorales2002"
+    "hostUrl": "https://github.com/migue02amc"
   },
   "retroTvCount": 21,
   "seoKeywords": [
@@ -63,7 +63,7 @@
       "iconBorder": "rgba(37, 99, 235, 0.2)",
       "iconType": "web",
       "name": "TicketPlus",
-      "url": "https://github.com/MiguelMorales2002",
+      "url": "https://github.com/migue02amc",
       "description": "Web ticketing platform with full-stack modules and REST API consumption for information flow.",
       "features": [
         "React + Vite on frontend",
@@ -81,7 +81,7 @@
       "iconBorder": "rgba(22, 163, 74, 0.22)",
       "iconType": "server",
       "name": "Medidietas",
-      "url": "https://github.com/MiguelMorales2002",
+      "url": "https://github.com/migue02amc",
       "description": "Nutrition application with macronutrient calculation and synchronization between desktop and mobile via REST APIs and gRPC.",
       "features": [
         "JavaFX + Android",
