@@ -8,8 +8,8 @@
     "type": "internship",
     "icon": "device-phone-mobile",
     "achievements": [
-      "Executed the migration of the institutional Eminus app to declarative UI with Jetpack Compose, implementing Clean Architecture and Room for local persistence.",
-      "Designed and executed software quality strategies through unit, integration, and functional testing using JUnit and MockK, ensuring the stability of the institutional application after its technological transition."
+      "Executed the migration of 15+ modules of the institutional Eminus app to declarative UI with Jetpack Compose, reducing UI code by ~30% while implementing Clean Architecture and Room for local persistence.",
+      "Designed and executed software quality strategies achieving 85% test coverage through unit, integration, and functional testing using JUnit and MockK, ensuring the stability of the institutional application after its technological transition."
     ],
     "technologies": [
       "Kotlin",
@@ -33,8 +33,8 @@
     "type": "social-service",
     "icon": "code-bracket-square",
     "achievements": [
-      "Developed new features and resolved defects in legacy code for the Institutional Tutoring Management System.",
-      "Designed and applied functional test plans for the validation of each system delivery."
+      "Developed 8+ new features and resolved 20+ defects in legacy code for the Institutional Tutoring Management System, improving the experience for 500+ users.",
+      "Designed and applied functional test plans with a 95% defect detection ratio for the validation of each system delivery."
     ],
     "technologies": [
       "PHP",

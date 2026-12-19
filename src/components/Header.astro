@@ -46,7 +46,7 @@ const external = siteData.navExternal
       </div>
 
       <div class="flex items-center gap-3">
-        <a href={isEn ? "/" : "/en/"} class="flex items-center justify-center w-10 h-10 rounded-full bg-slate-800 border border-slate-700 text-slate-300 font-bold hover:bg-indigo-600 hover:text-white transition-colors text-sm" title={isEn ? "Cambiar a Español" : "Switch to English"}>
+        <a href={isEn ? "/" : "/en/"} class="lang-toggle flex items-center justify-center w-10 h-10 rounded-full bg-slate-800 border border-slate-700 text-slate-300 font-bold hover:bg-indigo-600 hover:text-white transition-colors text-sm" title={isEn ? "Cambiar a Español" : "Switch to English"}>
           {isEn ? 'ES' : 'EN'}
         </a>
 
@@ -157,6 +157,9 @@ const external = siteData.navExternal
           </a>
         ))
       }
+      <a href={isEn ? "/" : "/en/"} class="overlay-quick-link overlay-lang-link">
+        {isEn ? '🇪🇸 Español' : '🇬🇧 English'}
+      </a>
     </div>
   </div>
 </div>
@@ -739,6 +742,19 @@ const external = siteData.navExternal
     header .container .gap-6 {
       gap: 1rem !important;
     }
+  }
+
+  @media (max-width: 420px) {
+    .lang-toggle {
+      display: none;
+    }
+    .overlay-lang-link {
+      display: inline-flex;
+    }
+  }
+
+  .overlay-lang-link {
+    display: none;
   }
 </style>
 
